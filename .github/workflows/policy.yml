@@ -1,0 +1,25 @@
+name: Daily Policy Brief
+
+# 每天北京时间 10:30 自动运行（UTC 02:30）
+on:
+  schedule:
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  policy-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate and push policy brief
+        env:
+          TZ: Asia/Shanghai
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+        run: python daily_policy.py
