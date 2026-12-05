@@ -1,0 +1,1454 @@
+{
+ "articles": [
+  {
+   "category": "心理健康",
+   "category_en": "Mental Health",
+   "source": "U.S. National Institute of Mental Health (NIMH)",
+   "title_en": "Depression",
+   "title_zh": "抑郁症",
+   "date": "Last reviewed December 2024",
+   "url": "https://www.nimh.nih.gov/health/topics/depression",
+   "highlights": [
+    [
+     "Depression can cause severe symptoms that affect how you feel, think, and handle daily activities.",
+     "抑郁症会引发严重症状，影响你的感受、思维方式和处理日常活动的能力。"
+    ],
+    [
+     "It is an illness that can affect anyone, regardless of age, race, income, culture, or education.",
+     "它是一种可能影响任何人的疾病，无论年龄、种族、收入、文化或教育程度。"
+    ],
+    [
+     "Depression is one of the most common mental disorders in the United States.",
+     "抑郁症是美国最常见的精神障碍之一。"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "en": "What is depression?",
+     "zh": "什么是抑郁症？"
+    },
+    {
+     "t": "p",
+     "dropcap": true,
+     "s": [
+      [
+       "Everyone feels sad or low sometimes, but these feelings usually pass with time.",
+       "每个人都有情绪低落或悲伤的时候，但这些感受通常会随时间消散。"
+      ],
+      [
+       "Depression (also called major depressive disorder or clinical depression) is different.",
+       "抑郁症（也称重度抑郁障碍或临床抑郁症）则不同。"
+      ],
+      [
+       "It can cause severe symptoms that affect how you feel, think, and handle daily activities, such as sleeping, eating, or working.",
+       "它可能引发严重症状，影响你的感受、思维方式以及处理睡眠、饮食或工作等日常活动的能力。"
+      ],
+      [
+       "It is an illness that can affect anyone—regardless of age, race, income, culture, or education.",
+       "它是一种可能影响任何人的疾病——无论年龄、种族、收入、文化或教育程度。"
+      ],
+      [
+       "Research suggests that genetic, biological, environmental, and psychological factors play a role in depression.",
+       "研究表明，遗传、生物、环境和心理因素都在抑郁症中发挥作用。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Why is NIMH studying depression?",
+     "zh": "NIMH 为什么要研究抑郁症？"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Depression is one of the most common mental disorders in the United States.",
+       "抑郁症是美国最常见的精神障碍之一。"
+      ],
+      [
+       "The symptoms range from mild to severe and can disrupt a person's ability to carry out everyday activities.",
+       "其症状从轻微到严重不等，会扰乱一个人进行日常活动的能力。"
+      ],
+      [
+       "It is linked to increased health care costs and other health conditions like heart disease and diabetes.",
+       "它与医疗成本上升以及心脏病和糖尿病等其他健康问题相关联。"
+      ],
+      [
+       "It is also a risk factor for suicidal thoughts and behaviors.",
+       "它也是自杀念头和行为的风险因素。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "How is NIMH research addressing this critical topic?",
+     "zh": "NIMH 的研究如何应对这一重大课题？"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "NIMH is funding and conducting research to learn more about what causes depression, how it affects the brain, and how to treat it effectively.",
+       "NIMH 正在资助并开展研究，以深入了解抑郁症的成因、它如何影响大脑，以及如何有效治疗。"
+      ],
+      [
+       "We're working to improve existing treatments like medications, talk therapy (including telehealth and online options), and brain stimulation therapy.",
+       "我们正致力于改进现有疗法，如药物、谈话治疗（包括远程医疗和在线选项）以及脑刺激疗法。"
+      ],
+      [
+       "We're investigating ways to identify which treatment will work best for a specific person and tailor treatments based on a person's unique characteristics and traits.",
+       "我们正在探索方法，以确定哪种疗法对特定个体最有效，并根据个人的独特特征和特质量身定制治疗方案。"
+      ],
+      [
+       "We're supporting research to develop and test therapies for people with treatment-resistant depression who don't improve after trying multiple treatment options.",
+       "我们支持研究，为尝试多种治疗方案后仍无改善的难治性抑郁症患者开发和测试疗法。"
+      ],
+      [
+       "We are also exploring new methods to prevent and treat depression and improve the delivery of care for people living with depression.",
+       "我们还在探索预防和治疗抑郁症的新方法，并改善抑郁症患者的医疗服务提供。"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "en": "If you or someone you know is struggling or having thoughts of suicide, call or text the 988 Suicide & Crisis Lifeline at 988.",
+     "zh": "如果你或你认识的人正陷入困境或有自杀念头，请拨打或发短信至 988 自杀与危机热线。"
+    }
+   ]
+  },
+  {
+   "category": "人体健康",
+   "category_en": "Physical Health",
+   "source": "American Heart Association (AHA)",
+   "title_en": "What is High Blood Pressure?",
+   "title_zh": "什么是高血压？",
+   "date": "Last reviewed August 14, 2025",
+   "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure",
+   "highlights": [
+    [
+     "High blood pressure can lead to other serious problems such as heart attack and stroke.",
+     "高血压会导致其他严重问题，如心脏病发作和中风。"
+    ],
+    [
+     "Nearly half of U.S. adults have high blood pressure. Many don't even know they have it.",
+     "近一半的美国成年人患有高血压。许多人甚至不知道自己患有高血压。"
+    ],
+    [
+     "The only way to know you have high blood pressure is to have your blood pressure checked.",
+     "知道自己是否患有高血压的唯一方法是检查血压。"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "en": "Quick facts",
+     "zh": "快速事实"
+    },
+    {
+     "t": "ul",
+     "i": [
+      [
+       "High blood pressure can lead to serious health problems.",
+       "高血压会导致严重的健康问题。"
+      ],
+      [
+       "It's important to have your blood pressure measured and to understand what your numbers mean.",
+       "测量血压并理解你的血压数值意味着什么，这很重要。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "What is high blood pressure?",
+     "zh": "什么是高血压？"
+    },
+    {
+     "t": "p",
+     "dropcap": true,
+     "s": [
+      [
+       "High blood pressure is also known as hypertension.",
+       "高血压也被称为 hypertension（血压过高）。"
+      ],
+      [
+       "It happens when the force of your blood pushing against the walls of your blood vessels is too high.",
+       "当血液冲击血管壁的力量过高时，就会发生高血压。"
+      ],
+      [
+       "High blood pressure can lead to other serious problems such as heart attack and stroke.",
+       "高血压可导致其他严重问题，如心脏病发作和中风。"
+      ],
+      [
+       "It can affect all age groups: children, young adults, adults and older adults.",
+       "它可能影响所有年龄段：儿童、年轻人、成年人和老年人。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Know your blood pressure numbers",
+     "zh": "了解你的血压数值"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Nearly half of U.S. adults have high blood pressure.",
+       "近一半的美国成年人患有高血压。"
+      ],
+      [
+       "Many don't even know they have it.",
+       "许多人甚至不知道自己患有高血压。"
+      ],
+      [
+       "The only way to know you have high blood pressure is to have your blood pressure checked.",
+       "知道自己是否患有高血压的唯一方法是检查血压。"
+      ],
+      [
+       "A diagnosis of high blood pressure will need to be made by a healthcare professional.",
+       "高血压的诊断需要由医疗专业人员进行。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Blood pressure and the circulatory system",
+     "zh": "血压与循环系统"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Your tissues and organs need the blood your circulatory system carries through the body.",
+       "你的组织和器官需要循环系统输送到全身的血液。"
+      ],
+      [
+       "Your heartbeat makes this happen by pushing blood through the blood vessels.",
+       "你的心跳通过推动血液流经血管来实现这一点。"
+      ],
+      [
+       "These vessels include arteries, veins and capillaries.",
+       "这些血管包括动脉、静脉和毛细血管。"
+      ],
+      [
+       "Blood pressure is the result of two forces.",
+       "血压是两种力量共同作用的结果。"
+      ],
+      [
+       "The first force (systolic pressure) happens as blood pumps out of the heart and into the arteries.",
+       "第一种力量（收缩压）产生于血液从心脏泵出并进入动脉时。"
+      ],
+      [
+       "The second force (diastolic pressure) is created as the heart rests between heart beats.",
+       "第二种力量（舒张压）产生于心脏在两次心跳之间休息时。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "The damage starts in your arteries and heart",
+     "zh": "损害始于动脉和心脏"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "When blood pressure is high for too long, it can damage the walls of blood vessels, causing them to develop tiny tears.",
+       "当血压长期过高时，会损伤血管壁，使其出现微小撕裂。"
+      ],
+      [
+       "To fix these damaged areas, the body sends special cells that stick to the site.",
+       "为了修复这些受损部位，身体会派出特殊细胞黏附在损伤处。"
+      ],
+      [
+       "Over time, substances such as cholesterol and fats may also build up at these damaged spots, forming plaque.",
+       "随着时间推移，胆固醇和脂肪等物质也可能在这些受损处堆积，形成斑块。"
+      ],
+      [
+       "As plaque slowly builds, it can make the inside of the arteries narrower.",
+       "随着斑块慢慢堆积，会使动脉内部变窄。"
+      ],
+      [
+       "This narrowing can block the flow of blood, further increasing blood pressure.",
+       "这种变窄会阻碍血流，进一步升高血压。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "High blood pressure is a 'silent killer'",
+     "zh": "高血压是「沉默的杀手」"
+    },
+    {
+     "t": "ul",
+     "i": [
+      [
+       "Most of the time there are no obvious symptoms.",
+       "大多数时候没有明显症状。"
+      ],
+      [
+       "Certain physical traits and lifestyle choices can raise your risk of high blood pressure.",
+       "某些身体特征和生活方式选择会提高你患高血压的风险。"
+      ],
+      [
+       "Untreated high blood pressure can cause heart attack, stroke and other health threats.",
+       "未经治疗的高血压会导致心脏病发作、中风和其他健康威胁。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Preventing and managing high blood pressure",
+     "zh": "预防和管理高血压"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "It's best to avoid high blood pressure altogether.",
+       "最好能完全避免高血压。"
+      ],
+      [
+       "Healthy lifestyle choices such as not smoking, eating a healthy diet and being physically active can help.",
+       "健康的生活方式选择，如不吸烟、健康饮食和积极运动，会有所帮助。"
+      ],
+      [
+       "If you have high blood pressure, work with your healthcare professional to control it.",
+       "如果你患有高血压，请与医疗专业人员合作控制它。"
+      ],
+      [
+       "This may mean taking medications in addition to making healthy lifestyle changes.",
+       "这可能意味着除改变健康生活方式外，还需要服药。"
+      ],
+      [
+       "Controlling your blood pressure will help you live a longer, healthier life.",
+       "控制血压将帮助你活得更长久、更健康。"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "category": "生活健康",
+   "category_en": "Lifestyle Health",
+   "source": "World Health Organization (WHO)",
+   "title_en": "Tobacco and nicotine",
+   "title_zh": "烟草与尼古丁",
+   "date": "Fact sheet · 26 June 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco",
+   "highlights": [
+    [
+     "Tobacco damages nearly every organ in the body, causing cancer, heart disease, stroke, lung disease and premature death.",
+     "烟草损害人体几乎所有器官，导致癌症、心脏病、中风、肺部疾病和过早死亡。"
+    ],
+    [
+     "Tobacco kills more than 7 million people each year, including over 1.6 million non-smokers exposed to second-hand smoke.",
+     "烟草每年导致超过 700 万人死亡，其中包括 160 多万接触二手烟的非吸烟者。"
+    ],
+    [
+     "All forms of tobacco use are harmful, and there is no safe level of exposure.",
+     "所有形式的烟草使用都是有害的，不存在安全的暴露水平。"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "en": "Key facts",
+     "zh": "关键事实"
+    },
+    {
+     "t": "ul",
+     "i": [
+      [
+       "Tobacco damages nearly every organ in the body, causing cancer, heart disease, stroke, lung disease, reduced fertility, weakened immunity and premature death.",
+       "烟草损害人体几乎所有器官，导致癌症、心脏病、中风、肺部疾病、生育能力下降、免疫力减弱和过早死亡。"
+      ],
+      [
+       "Tobacco kills more than 7 million people each year, including over 1.6 million non-smokers who are exposed to second-hand smoke.",
+       "烟草每年导致超过 700 万人死亡，其中包括 160 多万接触二手烟的非吸烟者。"
+      ],
+      [
+       "All forms of tobacco use are harmful, and there is no safe level of exposure.",
+       "所有形式的烟草使用都是有害的，不存在安全的暴露水平。"
+      ],
+      [
+       "Around 80% of the world's 1.2 billion tobacco users live in low- and middle-income countries.",
+       "全球 12 亿烟草使用者中，约 80% 生活在低收入和中等收入国家。"
+      ],
+      [
+       "Nicotine is highly addictive and harmful, particularly for children, adolescents and young adults whose brains are still developing.",
+       "尼古丁具有高度成瘾性且有害，尤其对大脑仍在发育的儿童、青少年和年轻人。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Overview",
+     "zh": "概览"
+    },
+    {
+     "t": "p",
+     "dropcap": true,
+     "s": [
+      [
+       "The tobacco epidemic is one of the biggest public health threats the world has ever faced.",
+       "烟草流行是世界有史以来面临的最大公共卫生威胁之一。"
+      ],
+      [
+       "It is responsible for over 7 million deaths annually as well as disability and long-term suffering from tobacco-related diseases.",
+       "它每年造成超过 700 万人死亡，并导致与烟草相关疾病带来的残疾和长期痛苦。"
+      ],
+      [
+       "Tobacco use is a major risk factor for cardiovascular and respiratory diseases, over 20 different types or subtypes of cancer, and many other debilitating health conditions.",
+       "烟草使用是心血管疾病、呼吸系统疾病、20 多种不同类型或亚型的癌症以及许多其他致残性疾病的主要风险因素。"
+      ],
+      [
+       "All forms of tobacco use are harmful, and there is no safe level of exposure to tobacco.",
+       "所有形式的烟草使用都是有害的，不存在安全的烟草暴露水平。"
+      ],
+      [
+       "Cigarette smoking is the most common form of tobacco use worldwide.",
+       "吸烟是全球最常见的烟草使用形式。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Nicotine and young people",
+     "zh": "尼古丁与年轻人"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Nicotine is highly addictive and harmful, particularly for children, adolescents and young adults whose brains are still developing.",
+       "尼古丁具有高度成瘾性且有害，尤其对大脑仍在发育的儿童、青少年和年轻人。"
+      ],
+      [
+       "Nicotine exposure during adolescence can affect brain development, including impacts on attention and learning.",
+       "青少年时期的尼古丁暴露会影响大脑发育，包括对注意力和学习的影响。"
+      ],
+      [
+       "Early nicotine use can increase the likelihood of long-term dependence and future use of other nicotine and tobacco products.",
+       "过早使用尼古丁会增加长期依赖以及日后使用其他尼古丁和烟草制品的可能性。"
+      ],
+      [
+       "Nicotine use also increases cardiovascular risk.",
+       "使用尼古丁还会增加心血管风险。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Second-hand smoke kills",
+     "zh": "二手烟致命"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "There is no safe level of exposure to second-hand tobacco smoke.",
+       "接触二手烟草烟雾不存在安全水平。"
+      ],
+      [
+       "Second-hand smoke causes serious cardiovascular and respiratory diseases, including coronary heart disease and lung cancer.",
+       "二手烟会导致严重的心血管和呼吸系统疾病，包括冠心病和肺癌。"
+      ],
+      [
+       "It kills more than 1.6 million people prematurely every year.",
+       "它每年导致超过 160 万人过早死亡。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Tobacco users need help to quit",
+     "zh": "烟草使用者需要戒烟帮助"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Among smokers who are aware of the dangers of tobacco, most want to quit.",
+       "在认识到烟草危害的吸烟者中，大多数都想戒烟。"
+      ],
+      [
+       "On average, across countries where the Global Adult Tobacco Survey has been conducted, over 60% of smokers indicated that they intend to quit.",
+       "平均而言，在开展过全球成人烟草调查的国家中，超过 60% 的吸烟者表示打算戒烟。"
+      ],
+      [
+       "Counselling and medication can more than double a tobacco user's chance of successful quitting.",
+       "咨询和药物能使烟草使用者成功戒烟的机会增加一倍以上。"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "en": "All forms of tobacco use are harmful, and there is no safe level of exposure to tobacco.",
+     "zh": "所有形式的烟草使用都是有害的，不存在安全的烟草暴露水平。"
+    }
+   ]
+  },
+  {
+   "category": "人体健康",
+   "category_en": "Physical Health",
+   "source": "U.S. Centers for Disease Control and Prevention (CDC)",
+   "title_en": "Type 2 Diabetes",
+   "title_zh": "2 型糖尿病",
+   "date": "May 15, 2024",
+   "url": "https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html",
+   "highlights": [
+    [
+     "About 1 in 8 Americans has diabetes, and most have type 2.",
+     "约八分之一的美国人患有糖尿病，其中大多数为 2 型。"
+    ],
+    [
+     "More children, teens, and young adults are developing type 2 diabetes than in the past.",
+     "相比过去，越来越多的儿童、青少年和年轻人患上 2 型糖尿病。"
+    ],
+    [
+     "Type 2 diabetes can be prevented or delayed with lifestyle changes.",
+     "通过改变生活方式可以预防或延缓 2 型糖尿病。"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "en": "Overview",
+     "zh": "概览"
+    },
+    {
+     "t": "p",
+     "dropcap": true,
+     "s": [
+      [
+       "More than 40 million Americans have diabetes (about 1 in 8), and about 90% to 95% of them have type 2 diabetes.",
+       "超过 4000 万美国人患有糖尿病（约八分之一），其中约 90% 至 95% 为 2 型糖尿病。"
+      ],
+      [
+       "Type 2 diabetes most often develops in people 45 or older, but more and more children, teens, and young adults are also developing it.",
+       "2 型糖尿病最常在 45 岁或以上的人群中发病，但越来越多的儿童、青少年和年轻人也在患病。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Symptoms",
+     "zh": "症状"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Type 2 diabetes symptoms often develop over several years and can go on for a long time without being noticed.",
+       "2 型糖尿病的症状往往在数年间逐渐出现，可能长期不被察觉。"
+      ],
+      [
+       "Sometimes there aren't any noticeable symptoms at all.",
+       "有时根本没有任何明显症状。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Risk factors",
+     "zh": "风险因素"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "You're at risk for type 2 diabetes if you have prediabetes or overweight.",
+       "如果你有糖尿病前期或超重，就处于 2 型糖尿病的风险之中。"
+      ],
+      [
+       "You're also at risk if you're 45 or older or have a parent, brother, or sister with type 2 diabetes.",
+       "如果你年满 45 岁，或父母、兄弟姐妹患有 2 型糖尿病，也处于风险之中。"
+      ],
+      [
+       "You can prevent or delay type 2 diabetes with proven lifestyle changes.",
+       "你可以通过经过验证的生活方式改变来预防或延缓 2 型糖尿病。"
+      ],
+      [
+       "These include losing weight if you have overweight, eating a healthy diet, and getting regular physical activity.",
+       "这些包括：如果超重则减重、健康饮食以及定期进行体育锻炼。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Causes",
+     "zh": "病因"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Insulin is a hormone made by your pancreas.",
+       "胰岛素是由胰腺分泌的一种激素。"
+      ],
+      [
+       "It acts like a key to let blood sugar into cells in your body for use as energy.",
+       "它像一把钥匙，让血糖进入你体内的细胞作为能量使用。"
+      ],
+      [
+       "If you have type 2 diabetes, cells don't respond normally to insulin.",
+       "如果你患有 2 型糖尿病，细胞对胰岛素的反应不正常。"
+      ],
+      [
+       "This is called insulin resistance.",
+       "这被称为胰岛素抵抗。"
+      ],
+      [
+       "Your pancreas makes more insulin to try to get cells to respond.",
+       "你的胰腺会分泌更多胰岛素，试图让细胞做出反应。"
+      ],
+      [
+       "Over time your pancreas can't keep up, and your blood sugar rises.",
+       "随着时间推移，你的胰腺无法跟上，血糖随之升高。"
+      ],
+      [
+       "High blood sugar is damaging to the body.",
+       "高血糖会损害身体。"
+      ],
+      [
+       "It can cause other serious health problems, such as heart disease, vision loss, and kidney disease.",
+       "它会导致其他严重健康问题，如心脏病、视力丧失和肾脏疾病。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Managing diabetes",
+     "zh": "管理糖尿病"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Diabetes is managed mostly by you, with support from your health care team, family, and other important people in your life.",
+       "糖尿病主要由你自己管理，并得到医疗团队、家人和生活中其他重要人士的支持。"
+      ],
+      [
+       "You may be able to manage your diabetes with healthy eating and being active.",
+       "你可能通过健康饮食和积极运动来控制糖尿病。"
+      ],
+      [
+       "Or your doctor may prescribe insulin or other diabetes medicines to help manage your blood sugar.",
+       "或者医生可能会开具胰岛素或其他糖尿病药物来帮助控制血糖。"
+      ],
+      [
+       "Ask your doctor how often to check your blood sugar and what your target blood sugar levels should be.",
+       "询问医生应多久检查一次血糖，以及你的目标血糖水平应该是多少。"
+      ],
+      [
+       "Keeping your blood sugar levels close to target will help you prevent or delay diabetes complications.",
+       "将血糖水平保持在接近目标值有助于预防或延缓糖尿病并发症。"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "en": "Stress is a part of life, but it can make managing diabetes harder. Regular physical activity, getting enough sleep, and relaxation exercises can help.",
+     "zh": "压力是生活的一部分，但会让糖尿病管理变得更困难。规律的体育活动、充足的睡眠和放松练习会有所帮助。"
+    }
+   ]
+  },
+  {
+   "category": "生活健康",
+   "category_en": "Lifestyle Health",
+   "source": "World Health Organization (WHO)",
+   "title_en": "Alcohol",
+   "title_zh": "酒精",
+   "date": "Fact sheet · 28 June 2024",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+   "highlights": [
+    [
+     "Worldwide, around 2.6 million deaths were caused by alcohol consumption in 2019.",
+     "2019 年全球约有 260 万人死亡归因于饮酒。"
+    ],
+    [
+     "Alcohol consumption is found to play a causal role in more than 200 diseases, injuries and other health conditions.",
+     "研究发现，饮酒在 200 多种疾病、伤害和其他健康状况中起因果作用。"
+    ],
+    [
+     "There is no form of alcohol consumption that is risk-free.",
+     "不存在无风险的饮酒形式。"
+    ]
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "en": "Key facts",
+     "zh": "关键事实"
+    },
+    {
+     "t": "ul",
+     "i": [
+      [
+       "Alcohol or alcoholic beverages contain ethanol, a psychoactive and toxic substance that can cause dependence.",
+       "酒精或含酒精饮料含有乙醇，这是一种可导致依赖的精神活性有毒物质。"
+      ],
+      [
+       "Worldwide, around 2.6 million deaths were caused by alcohol consumption in 2019.",
+       "2019 年全球约有 260 万人死亡由饮酒造成。"
+      ],
+      [
+       "An estimated 400 million people, or 7% of the world's population aged 15 years and older, lived with alcohol use disorders.",
+       "估计有 4 亿人（占全球 15 岁及以上人口的 7%）患有酒精使用障碍。"
+      ],
+      [
+       "Alcohol consumption, even at low levels can bring health risks, but most alcohol related harms come from heavy episodic or heavy continuous alcohol consumption.",
+       "即使少量饮酒也会带来健康风险，但大多数酒精相关危害来自重度间歇性或重度持续性饮酒。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Overview",
+     "zh": "概览"
+    },
+    {
+     "t": "p",
+     "dropcap": true,
+     "s": [
+      [
+       "Alcohol and alcoholic beverages contain ethanol, which is a psychoactive and toxic substance with dependence-producing properties.",
+       "酒精和含酒精饮料含有乙醇，这是一种具有依赖性的精神活性有毒物质。"
+      ],
+      [
+       "Alcohol has been widely used in many cultures for centuries, but it is associated with significant health risks and harms.",
+       "酒精在许多文化中被广泛使用数百年，但它与重大的健康风险和危害相关。"
+      ],
+      [
+       "Worldwide, 2.6 million deaths were attributable to alcohol consumption in 2019, of which 2 million were among men and 0.6 million among women.",
+       "2019 年全球有 260 万人死亡归因于饮酒，其中 200 万为男性，60 万为女性。"
+      ],
+      [
+       "People of younger age (20–39 years) are disproportionately affected by alcohol consumption.",
+       "较年轻的人群（20–39 岁）受到饮酒的影响尤为严重。"
+      ],
+      [
+       "There has been some progress; from 2010 to 2019, the number of alcohol-attributable deaths per 100 000 people decreased by 20.2% globally.",
+       "取得了一些进展：从 2010 年到 2019 年，全球每 10 万人中归因于酒精的死亡人数下降了 20.2%。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Health risks of alcohol use",
+     "zh": "饮酒的健康风险"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Alcohol consumption is found to play a causal role in more than 200 diseases, injuries and other health conditions.",
+       "研究发现，饮酒在 200 多种疾病、伤害和其他健康状况中发挥因果作用。"
+      ],
+      [
+       "Drinking alcohol is associated with risks of developing noncommunicable diseases such as liver diseases, heart diseases, and different types of cancers.",
+       "饮酒与患肝病、心脏病和不同类型癌症等非传染性疾病的风险相关。"
+      ],
+      [
+       "It is also associated with mental health and behavioural conditions such as depression, anxiety and alcohol use disorders.",
+       "它还与抑郁、焦虑和酒精使用障碍等心理健康和行为问题相关。"
+      ],
+      [
+       "Alcohol is an established carcinogen and alcohol consumption increases the risk of several cancers, including breast, liver, head and neck, oesophageal and colorectal cancers.",
+       "酒精是公认的致癌物，饮酒会增加多种癌症的风险，包括乳腺癌、肝癌、头颈癌、食道癌和结直肠癌。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Harm to others",
+     "zh": "对他人的伤害"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "Alcohol consumption also causes significant harm to others, not just to the person consuming alcohol.",
+       "饮酒不仅对饮酒者本人造成严重伤害，也会伤害他人。"
+      ],
+      [
+       "In 2019, of a total of 298 000 deaths from alcohol-related road crashes, 156 000 deaths were caused by someone else's drinking.",
+       "2019 年，在 29.8 万起与酒精相关的道路交通事故死亡中，有 15.6 万起是由他人饮酒造成的。"
+      ],
+      [
+       "Other injuries, intentional or unintentional, include falls, drowning, burns, sexual assault, intimate partner violence and suicide.",
+       "其他伤害（有意或无意）包括跌倒、溺水、烧伤、性侵犯、亲密伴侣暴力和自杀。"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "en": "Factors affecting alcohol-related harm",
+     "zh": "影响酒精相关危害的因素"
+    },
+    {
+     "t": "p",
+     "s": [
+      [
+       "There is no form of alcohol consumption that is risk-free.",
+       "不存在无风险的饮酒形式。"
+      ],
+      [
+       "Even low levels of alcohol consumption carry some risks and can cause harm.",
+       "即使少量饮酒也存在一定风险并可能造成伤害。"
+      ],
+      [
+       "The level of risk depends on several factors, including the amount consumed, frequency of drinking, and the health status of the individual.",
+       "风险程度取决于多个因素，包括饮酒量、饮酒频率以及个人的健康状况。"
+      ],
+      [
+       "Most alcohol related harms come from heavy episodic or heavy continuous alcohol consumption.",
+       "大多数酒精相关危害来自重度间歇性或重度持续性饮酒。"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "en": "By working together, with due diligence and protection from conflicts of interest, the negative health and social consequences of alcohol can be effectively reduced.",
+     "zh": "通过共同努力、尽职调查并防范利益冲突，可以有效减少酒精带来的负面健康和社会后果。"
+    }
+   ]
+  }
+ ],
+ "gloss": {
+  "a": "一（个）",
+  "ability": "能力",
+  "able": "能够的",
+  "about": "关于；大约",
+  "across": "横跨；在……各处",
+  "active": "活跃的；积极的",
+  "activities": "活动（复数）",
+  "activity": "活动",
+  "acts": "充当；行为",
+  "addictive": "让人上瘾的",
+  "addition": "增加；添加",
+  "addressing": "处理；应对",
+  "adolescence": "青春期",
+  "adolescents": "青少年",
+  "adult": "成年人",
+  "adults": "成年人（复数）",
+  "affect": "影响",
+  "affected": "受影响的",
+  "affecting": "影响（现在分词）",
+  "affects": "影响（第三人称单数）",
+  "after": "在……之后",
+  "against": "对抗；靠着",
+  "age": "年龄",
+  "aged": "……岁的",
+  "alcohol": "酒精",
+  "alcoholic": "含酒精的；酒精的",
+  "all": "所有的",
+  "also": "也",
+  "altogether": "完全； altogether",
+  "american": "美国的；美国人",
+  "americans": "美国人（复数）",
+  "among": "在……之中",
+  "amount": "量；数量",
+  "an": "一个",
+  "and": "和",
+  "annually": "每年地",
+  "anxiety": "焦虑",
+  "any": "任何的",
+  "anyone": "任何人",
+  "are": "是（复数）",
+  "areas": "领域；地区",
+  "around": "大约；周围",
+  "arteries": "动脉（复数）",
+  "as": "作为；如同",
+  "ask": "询问",
+  "assault": "侵犯；攻击",
+  "associated": "相关的；有关联的",
+  "association": "协会；关联",
+  "at": "在",
+  "attack": "发作；攻击",
+  "attention": "注意力",
+  "attributable": "可归因于……的",
+  "average": "平均的；平均",
+  "avoid": "避免",
+  "aware": "意识到的",
+  "based": "基于……的",
+  "be": "是；存在",
+  "beats": "跳动（第三人称单数）",
+  "been": "曾是（过去分词）",
+  "behaviors": "行为（复数）",
+  "behavioural": "行为的",
+  "being": "存在；是（动名词）",
+  "best": "最好的",
+  "between": "在……之间",
+  "beverages": "饮料（复数）",
+  "biggest": "最大的",
+  "billion": "十亿",
+  "biological": "生物学的",
+  "block": "阻塞；阻断",
+  "blood": "血液",
+  "body": "身体",
+  "brain": "大脑",
+  "brains": "大脑（复数）",
+  "breast": "乳房；胸部",
+  "bring": "带来",
+  "brother": "兄弟",
+  "build": "建立",
+  "builds": "建立（第三人称单数）",
+  "burns": "烧伤；灼伤",
+  "but": "但是",
+  "by": "通过；被",
+  "call": "拨打；称呼",
+  "called": "叫做；被称为",
+  "can": "能够；可以",
+  "cancer": "癌症",
+  "cancers": "癌症（复数）",
+  "capillaries": "毛细血管",
+  "carcinogen": "致癌物",
+  "cardiovascular": "心血管的",
+  "care": "护理；照护",
+  "carries": "携带；输送",
+  "carry": "携带；输送",
+  "causal": "因果的",
+  "cause": "导致；原因",
+  "caused": "导致的（过去式/过去分词）",
+  "causes": "导致（第三人称单数）",
+  "causing": "导致（现在分词）",
+  "cells": "细胞（复数）",
+  "centuries": "世纪（复数）",
+  "certain": "某些；确定的",
+  "chance": "机会",
+  "changes": "改变（复数）",
+  "characteristics": "特征（复数）",
+  "check": "检查",
+  "checked": "检查过的",
+  "children": "儿童（复数）",
+  "choices": "选择（复数）",
+  "cholesterol": "胆固醇",
+  "cigarette": "香烟",
+  "circulatory": "循环的",
+  "clinical": "临床的",
+  "close": "接近；关闭",
+  "colorectal": "结直肠的",
+  "come": "来",
+  "common": "常见的",
+  "complications": "并发症（复数）",
+  "conditions": "状况；疾病（复数）",
+  "conducted": "开展；实施（过去式）",
+  "conducting": "开展；实施（现在分词）",
+  "conflicts": "冲突（复数）",
+  "consequences": "后果（复数）",
+  "consumed": "消费；消费掉的",
+  "consuming": "消费（现在分词）",
+  "consumption": "消费；摄入",
+  "contain": "含有",
+  "continuous": "持续的",
+  "control": "控制",
+  "controlling": "控制（现在分词）",
+  "coronary": "冠状的",
+  "costs": "成本；费用",
+  "counselling": "咨询；辅导",
+  "countries": "国家（复数）",
+  "crashes": "撞车事故（复数）",
+  "created": "产生；造成",
+  "crisis": "危机",
+  "critical": "关键的；危急的",
+  "culture": "文化",
+  "cultures": "文化（复数）",
+  "daily": "每日的",
+  "damage": "损害",
+  "damaged": "受损的",
+  "damages": "损害（第三人称单数）",
+  "damaging": "损害（现在分词）",
+  "dangers": "危险（复数）",
+  "death": "死亡",
+  "deaths": "死亡（复数）",
+  "debilitating": "使人衰弱的",
+  "decreased": "下降；减少",
+  "delay": "延缓；延迟",
+  "delayed": "延缓的",
+  "delivery": "提供；递送",
+  "dependence": "依赖；成瘾",
+  "depends": "取决于",
+  "depression": "抑郁症；沮丧",
+  "depressive": "抑郁的",
+  "detail": "细节",
+  "develop": "发展；患上",
+  "developing": "发展中的；患上（现在分词）",
+  "development": "发育；发展",
+  "develops": "发展；患上（第三人称单数）",
+  "diabetes": "糖尿病",
+  "diagnosis": "诊断",
+  "diastolic": "舒张的",
+  "diet": "饮食",
+  "different": "不同的",
+  "diligence": "尽职；勤勉",
+  "disability": "残疾；失能",
+  "disease": "疾病",
+  "diseases": "疾病（复数）",
+  "disorder": "障碍；失调",
+  "disorders": "障碍（复数）",
+  "disproportionately": "不成比例地",
+  "disrupt": "扰乱；破坏",
+  "doctor": "医生",
+  "double": "使加倍；两倍",
+  "drinking": "饮酒；喝",
+  "drowning": "溺水",
+  "due": "由于；因为",
+  "during": "在……期间",
+  "each": "每个",
+  "early": "早期的；早的",
+  "eating": "饮食；吃",
+  "education": "教育",
+  "effectively": "有效地",
+  "energy": "能量",
+  "enough": "足够的",
+  "environmental": "环境的",
+  "epidemic": "流行病；疫情",
+  "episodic": "间歇性的",
+  "established": "确定的；既定的",
+  "estimated": "估计的",
+  "ethanol": "乙醇",
+  "even": "甚至；即使",
+  "ever": "曾经",
+  "every": "每个",
+  "everyday": "日常的",
+  "everyone": "每个人",
+  "exercises": "练习；锻炼（复数）",
+  "existing": "现有的",
+  "exploring": "探索（现在分词）",
+  "exposed": "接触过的；暴露的",
+  "exposure": "暴露；接触",
+  "faced": "面临（过去分词）",
+  "fact": "事实",
+  "factor": "因素",
+  "factors": "因素（复数）",
+  "facts": "事实（复数）",
+  "falls": "跌倒（复数）",
+  "family": "家庭",
+  "fats": "脂肪（复数）",
+  "feel": "感觉",
+  "feelings": "感受（复数）",
+  "feels": "感觉（第三人称单数）",
+  "fertility": "生育能力",
+  "first": "第一；首先",
+  "fix": "修复",
+  "flow": "流动",
+  "for": "为了；因为",
+  "force": "力量",
+  "forces": "力量（复数）",
+  "form": "形式；形成",
+  "forming": "形成（现在分词）",
+  "forms": "形式（复数）",
+  "found": "发现（过去式）",
+  "frequency": "频率",
+  "from": "从；来自",
+  "funding": "资助",
+  "further": "进一步的；进一步",
+  "future": "未来",
+  "genetic": "遗传的",
+  "get": "获得；变得",
+  "getting": "获得（现在分词）",
+  "global": "全球的",
+  "globally": "在全球范围内",
+  "groups": "群体（复数）",
+  "half": "一半",
+  "handle": "处理",
+  "happen": "发生",
+  "happens": "发生（第三人称单数）",
+  "harder": "更难的；更困难地",
+  "harm": "伤害",
+  "harmful": "有害的",
+  "harms": "危害（复数）",
+  "has": "有（第三人称单数）",
+  "have": "有",
+  "having": "有（现在分词）",
+  "head": "头部",
+  "health": "健康",
+  "healthcare": "医疗保健",
+  "healthier": "更健康的",
+  "healthy": "健康的",
+  "heart": "心脏",
+  "heartbeat": "心跳",
+  "heavy": "大量的；重的",
+  "help": "帮助",
+  "high": "高的",
+  "highly": "高度地；非常",
+  "hormone": "激素",
+  "how": "如何",
+  "hypertension": "高血压",
+  "identify": "识别；确定",
+  "if": "如果",
+  "illness": "疾病",
+  "immunity": "免疫力",
+  "impacts": "影响（复数）",
+  "important": "重要的",
+  "improve": "改善；改进",
+  "in": "在……里",
+  "include": "包括",
+  "including": "包括（现在分词）",
+  "income": "收入",
+  "increase": "增加",
+  "increased": "增加了的",
+  "increases": "增加（第三人称单数）",
+  "increasing": "增加（现在分词）",
+  "indicated": "表明；表示",
+  "individual": "个人；个体的",
+  "injuries": "伤害；损伤（复数）",
+  "inside": "在……内部",
+  "institute": "研究所；机构",
+  "insulin": "胰岛素",
+  "intend": "打算",
+  "intentional": "故意的",
+  "interest": "利益；兴趣",
+  "intimate": "亲密的",
+  "into": "进入",
+  "investigating": "调查；研究（现在分词）",
+  "is": "是（第三人称单数）",
+  "it": "它",
+  "just": "仅仅；刚刚",
+  "keep": "保持",
+  "keeping": "保持（现在分词）",
+  "key": "关键的；关键",
+  "kidney": "肾脏",
+  "killer": "杀手",
+  "kills": "杀死（第三人称单数）",
+  "know": "知道",
+  "known": "已知的",
+  "last": "最后的；最近一次的",
+  "lead": "导致；领导",
+  "learn": "了解；学习",
+  "learning": "学习（动名词）",
+  "let": "让",
+  "level": "水平",
+  "levels": "水平（复数）",
+  "life": "生活；生命",
+  "lifeline": "生命线",
+  "lifestyle": "生活方式",
+  "like": "像；如同",
+  "likelihood": "可能性",
+  "linked": "有关联的；联系到",
+  "live": "生活；活着",
+  "lived": "生活过（过去式）",
+  "liver": "肝脏",
+  "living": "生活（现在分词）",
+  "long": "长的；长期",
+  "longer": "更长的",
+  "losing": "减（重）；失去",
+  "loss": "丧失；损失",
+  "low": "低的",
+  "lung": "肺",
+  "made": "制作；使（过去式）",
+  "major": "重大的；主要的",
+  "make": "使；制作",
+  "makes": "使（第三人称单数）",
+  "making": "使；制作（现在分词）",
+  "manage": "管理；控制",
+  "managed": "管理（过去式）",
+  "managing": "管理（现在分词）",
+  "many": "许多",
+  "may": "可能；可以",
+  "mean": "意味着",
+  "measured": "测量过的",
+  "medication": "药物",
+  "medications": "药物（复数）",
+  "medicines": "药物（复数）",
+  "men": "男性（复数）",
+  "mental": "精神的；心理的",
+  "methods": "方法（复数）",
+  "mild": "轻微的",
+  "million": "百万",
+  "more": "更多的",
+  "most": "大多数；最",
+  "mostly": "主要地",
+  "multiple": "多种的；多个的",
+  "narrower": "更窄的",
+  "narrowing": "变窄；狭窄化",
+  "national": "国家的；全国的",
+  "nearly": "几乎；将近",
+  "neck": "颈部",
+  "need": "需要",
+  "negative": "负面的",
+  "new": "新的",
+  "nicotine": "尼古丁",
+  "no": "没有；不",
+  "noncommunicable": "非传染性的",
+  "normally": "正常地",
+  "not": "不",
+  "note": "注意；注释",
+  "noticeable": "明显的",
+  "noticed": "注意到（过去式）",
+  "number": "数字；数量",
+  "numbers": "数字（复数）",
+  "obvious": "明显的",
+  "oesophageal": "食道的",
+  "of": "……的",
+  "often": "经常",
+  "older": "年长的；更年长的",
+  "on": "在……上",
+  "one": "一；一个",
+  "online": "在线的；在线地",
+  "only": "仅仅；唯一的",
+  "options": "选项（复数）",
+  "or": "或者",
+  "organ": "器官",
+  "organization": "组织；机构",
+  "organs": "器官（复数）",
+  "other": "其他的",
+  "others": "其他人",
+  "out": "出；向外",
+  "over": "超过；在……上方",
+  "overweight": "超重",
+  "pancreas": "胰腺",
+  "parent": "父母",
+  "part": "部分",
+  "particularly": "尤其；特别",
+  "partner": "伴侣",
+  "pass": "过去；消散",
+  "past": "过去的；以往",
+  "people": "人们",
+  "per": "每",
+  "person": "人",
+  "physical": "身体的；人体的",
+  "physically": "身体上地",
+  "plaque": "斑块",
+  "play": "发挥；扮演",
+  "population": "人口",
+  "prediabetes": "糖尿病前期",
+  "premature": "过早的",
+  "prematurely": "过早地",
+  "prescribe": "开（药方）",
+  "pressure": "压力",
+  "prevent": "预防",
+  "prevented": "预防（过去式）",
+  "preventing": "预防（现在分词）",
+  "prevention": "预防（名词）",
+  "problems": "问题（复数）",
+  "products": "产品（复数）",
+  "professional": "专业的；专业人员",
+  "progress": "进展",
+  "properties": "特性；性质",
+  "protection": "保护",
+  "proven": "经过验证的；证实的",
+  "psychoactive": "精神活性的",
+  "psychological": "心理的",
+  "public": "公共的；公众的",
+  "pumps": "泵送；抽吸",
+  "pushing": "推动（现在分词）",
+  "quick": "快速的",
+  "quit": "戒除；戒烟",
+  "quitting": "戒除（动名词）",
+  "race": "种族",
+  "raise": "提高；增加",
+  "range": "范围",
+  "reduced": "减少的",
+  "regardless": "不管；不论",
+  "regular": "规律的；定期的",
+  "related": "相关的",
+  "relaxation": "放松",
+  "research": "研究",
+  "resistance": "抵抗；抵抗能力",
+  "respiratory": "呼吸的",
+  "respond": "反应；回应",
+  "responsible": "负责任的；作为原因的",
+  "rests": "休息（第三人称单数）",
+  "result": "结果",
+  "reviewed": "审阅过；最近审查的",
+  "rises": "上升（第三人称单数）",
+  "risk": "风险",
+  "risks": "风险（复数）",
+  "road": "道路",
+  "role": "作用；角色",
+  "sad": "悲伤的",
+  "safe": "安全的",
+  "second": "第二；秒",
+  "sends": "派出；发送",
+  "serious": "严重的",
+  "several": "几个；若干",
+  "severe": "严重的",
+  "sexual": "性（方面）的",
+  "should": "应该",
+  "significant": "显著的；重大的",
+  "silent": "沉默的；无声的",
+  "sister": "姐妹",
+  "site": "部位；地点",
+  "sleep": "睡眠",
+  "sleeping": "睡觉（动名词）",
+  "slowly": "缓慢地",
+  "smoke": "烟雾；吸烟",
+  "smokers": "吸烟者（复数）",
+  "smoking": "吸烟",
+  "social": "社会的",
+  "some": "一些",
+  "someone": "某人",
+  "sometimes": "有时",
+  "special": "特殊的；专门的",
+  "specific": "特定的；具体的",
+  "spots": "部位；斑点",
+  "starts": "开始（第三人称单数）",
+  "states": "州；国家",
+  "status": "状况；地位",
+  "stick": "黏附；坚持",
+  "still": "仍然",
+  "stimulation": "刺激",
+  "stress": "压力",
+  "stroke": "中风",
+  "struggling": "挣扎；困扰（现在分词）",
+  "studying": "研究（现在分词）",
+  "substance": "物质",
+  "substances": "物质（复数）",
+  "subtypes": "亚型（复数）",
+  "successful": "成功的",
+  "such": "这样的；例如",
+  "suffering": "痛苦；遭受",
+  "sugar": "糖",
+  "suggests": "表明；提示",
+  "suicidal": "自杀的",
+  "suicide": "自杀",
+  "support": "支持",
+  "supporting": "支持（现在分词）",
+  "survey": "调查",
+  "symptoms": "症状（复数）",
+  "system": "系统",
+  "systolic": "收缩的",
+  "tailor": "量身定制",
+  "taking": "服用；采取",
+  "talk": "谈话",
+  "target": "目标",
+  "team": "团队",
+  "tears": "撕裂；眼泪",
+  "teens": "青少年（复数）",
+  "telehealth": "远程医疗",
+  "test": "检测；测试",
+  "than": "比",
+  "that": "那；那个",
+  "them": "他们；它们",
+  "therapies": "疗法（复数）",
+  "therapy": "疗法",
+  "there": "那里",
+  "these": "这些",
+  "they": "他们",
+  "think": "认为；思考",
+  "this": "这个",
+  "thoughts": "想法；念头",
+  "threats": "威胁（复数）",
+  "through": "通过；穿过",
+  "time": "时间",
+  "tiny": "微小的",
+  "tissues": "组织（复数）",
+  "to": "到；向",
+  "tobacco": "烟草",
+  "together": "一起",
+  "too": "也；太",
+  "topic": "话题；主题",
+  "topics": "主题（复数）",
+  "total": "总数；总共",
+  "toxic": "有毒的",
+  "traits": "特征（复数）",
+  "treat": "治疗",
+  "treatment": "治疗",
+  "treatments": "疗法；治疗（复数）",
+  "try": "尝试",
+  "trying": "尝试（现在分词）",
+  "two": "二；两个",
+  "type": "类型",
+  "types": "类型（复数）",
+  "understand": "理解",
+  "unintentional": "非故意的",
+  "unique": "独特的",
+  "united": "联合的；统一的",
+  "untreated": "未经治疗的",
+  "up": "向上",
+  "use": "使用",
+  "used": "使用过的",
+  "users": "使用者（复数）",
+  "usually": "通常",
+  "veins": "静脉（复数）",
+  "vessels": "血管（复数）",
+  "violence": "暴力",
+  "vision": "视力",
+  "walls": "壁；墙（复数）",
+  "want": "想要",
+  "way": "方式",
+  "ways": "方式（复数）",
+  "we": "我们",
+  "weakened": "削弱的；减弱的",
+  "weight": "体重；重量",
+  "well": "好；良好地",
+  "were": "是（过去式复数）",
+  "what": "什么",
+  "when": "当……时",
+  "where": "在哪里",
+  "which": "哪一个",
+  "who": "谁",
+  "whose": "谁的",
+  "why": "为什么",
+  "widely": "广泛地",
+  "will": "将；会",
+  "with": "与；带有",
+  "without": "没有；不",
+  "women": "女性（复数）",
+  "work": "工作；起作用",
+  "working": "工作（现在分词）",
+  "world": "世界",
+  "worldwide": "在世界范围内",
+  "year": "年",
+  "years": "年（复数）",
+  "you": "你；你们",
+  "young": "年轻的",
+  "younger": "更年轻的",
+  "your": "你的",
+  "aren't": "不是（are not）",
+  "can't": "不能（cannot）",
+  "don't": "不（do not）",
+  "else's": "别人的",
+  "en": "（缩写）",
+  "it's": "它是（it is）",
+  "we're": "我们正在（we are）",
+  "you're": "你是（you are）",
+  "world's": "世界的",
+  "person's": "一个人的",
+  "user's": "使用者的",
+  "h": "（字母 h）",
+  "p": "（字母 p）",
+  "s": "（字母 s）",
+  "u": "（字母 u）",
+  "cdc": "美国疾控中心",
+  "nimh": "美国国立精神卫生研究所",
+  "nih": "美国国立卫生研究院",
+  "aha": "美国心脏协会",
+  "gov": "政府（域名缩写）",
+  "html": "网页文件格式",
+  "https": "安全超文本传输协议",
+  "www": "万维网",
+  "about-type": "关于类型（链接片段）",
+  "alcohol-attributable": "酒精归因的",
+  "alcohol-related": "酒精相关的",
+  "dependence-producing": "产生依赖性的",
+  "fact-sheets": "实况报道",
+  "health-topics": "健康主题（链接片段）",
+  "high-blood-pressure": "高血压（链接片段）",
+  "long-term": "长期的",
+  "middle-income": "中等收入的",
+  "news-room": "新闻中心（链接片段）",
+  "non-smokers": "非吸烟者",
+  "risk-free": "无风险的",
+  "second-hand": "二手的；间接的",
+  "the-facts-about-high-blood-pressure": "高血压事实（链接片段）",
+  "tobacco-related": "烟草相关的",
+  "treatment-resistant": "难治性的",
+  "august": "八月",
+  "centers": "中心（复数）",
+  "december": "十二月",
+  "go": "去；前往",
+  "int": "（缩写）",
+  "june": "六月",
+  "org": "组织（域名缩写）",
+  "overview": "概览；概述",
+  "sheet": "一张；单页",
+  "text": "文本；正文",
+  "the": "这个；定冠词",
+  "ul": "（列表标签）"
+ }
+}
