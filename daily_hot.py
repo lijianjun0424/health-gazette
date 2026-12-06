@@ -17,7 +17,7 @@ import json
 import datetime
 import urllib.request
 import urllib.parse
-from push_state import should_push
+from push_state import is_pushed, mark_pushed
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 WEEK_ZH = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
@@ -167,8 +167,13 @@ def push_serverchan(sendkey, title, desp):
         with urllib.request.urlopen(req, timeout=30) as resp:
             body = resp.read().decode("utf-8", "ignore")
             print("PUSH RESULT:", body[:300])
+            try:
+                return json.loads(body).get("code") == 0
+            except Exception:
+                return '"code":0' in body.replace(" ", "") or "SUCCESS" in body
     except Exception as e:
         print("PUSH FAILED:", repr(e))
+        return False
 
 
 def main():
@@ -185,14 +190,19 @@ def main():
     cross = cross_platform(data)
     desp = build_digest(data, failed, cross, today)
 
-    if not should_push("hot", today):
+    if is_pushed("hot", today):
         print("ALREADY PUSHED today, skip.")
         return
 
     sendkey = os.environ.get("SERVERCHAN_KEY", "").strip()
     if sendkey:
         title = "全网热点速览 · %s" % today.strftime("%m月%d日")
-        push_serverchan(sendkey, title, desp)
+        ok = push_serverchan(sendkey, title, desp)
+        if ok:
+            mark_pushed("hot", today)
+            print("PUSH CONFIRMED, state marked.")
+        else:
+            print("PUSH NOT CONFIRMED, state NOT marked; guard may retry.")
     else:
         print("SERVERCHAN_KEY not set, skip push.")
         print(desp[:2000])
