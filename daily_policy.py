@@ -25,6 +25,7 @@ import re
 import datetime
 import urllib.request
 import urllib.parse
+from push_state import should_push
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 WEEK_ZH = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
@@ -176,6 +177,10 @@ def main():
         return
 
     desp = build_brief(policies, jiedu, today, days)
+
+    if not should_push("policy", today):
+        print("ALREADY PUSHED today, skip.")
+        return
 
     sendkey = os.environ.get("SERVERCHAN_KEY", "").strip()
     if sendkey:
