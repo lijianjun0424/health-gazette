@@ -1,0 +1,41 @@
+name: Push Guard
+
+# 独立巡检：北京时间每小时 08:35-14:35 检查三条推送是否已成功送达，缺哪条补哪条。
+# 主触发来自 cron-job.org 外部心跳；这里的 schedule 只是 GitHub 侧的第二层备份。
+on:
+  schedule:
+    - cron: '35 0 * * *'
+    - cron: '35 1 * * *'
+    - cron: '35 2 * * *'
+    - cron: '35 3 * * *'
+    - cron: '35 4 * * *'
+    - cron: '35 5 * * *'
+    - cron: '35 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: push-guard
+  cancel-in-progress: false
+
+jobs:
+  check-and-repair:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Check push state and dispatch missing jobs
+        env:
+          TZ: Asia/Shanghai
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python guard.py
