@@ -2,6 +2,7 @@ name: Daily Health Gazette
 
 # 北京时间每天多次尝试（UTC 00:30 / 01:30 / 04:30 = 北京 08:30 / 09:30 / 12:30）
 # GitHub 定时偶尔会跳过某时间点，多备份点 + 脚本内去重保证每天只推一次
+# 所有推送任务共用同一并发组，串行执行，末尾巡检补齐当天其它未推内容
 on:
   schedule:
     - cron: '30 0 * * *'
@@ -13,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: push-health
+  group: daily-push-all
   cancel-in-progress: false
 
 jobs:
@@ -35,6 +36,14 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           READ_URL: ${{ vars.READ_URL }}
         run: python daily.py
+
+      - name: Repair any missing pushes
+        env:
+          TZ: Asia/Shanghai
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          READ_URL: ${{ vars.READ_URL }}
+        run: python guard.py
 
       - name: Commit generated files
         run: |
