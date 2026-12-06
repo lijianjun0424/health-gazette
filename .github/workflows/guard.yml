@@ -1,7 +1,7 @@
 name: Push Guard
 
-# 独立巡检：北京时间每小时 08:35-14:35 检查三条推送是否已成功送达，缺哪条补哪条。
-# 主触发来自 cron-job.org 外部心跳；这里的 schedule 只是 GitHub 侧的第二层备份。
+# 巡检补发：北京时间 08:35-14:35 每小时检查三条推送是否成功，缺哪条就直接补发哪条。
+# 不依赖 GitHub 二次调度——命中一次就能补齐当天全部到点未推内容。
 on:
   schedule:
     - cron: '35 0 * * *'
@@ -14,11 +14,10 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  actions: write
+  contents: write
 
 concurrency:
-  group: push-guard
+  group: daily-push-all
   cancel-in-progress: false
 
 jobs:
@@ -33,9 +32,19 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Check push state and dispatch missing jobs
+      - name: Check push state and repair missing
         env:
           TZ: Asia/Shanghai
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
           GITHUB_REPOSITORY: ${{ github.repository }}
+          READ_URL: ${{ vars.READ_URL }}
         run: python guard.py
+
+      - name: Commit state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs archive .last_articles.json .push_state.json || true
+          git diff --staged --quiet || git commit -m "Auto: guard repair $(date +%Y-%m-%d)"
+          git pull --rebase origin main || true
+          git push
