@@ -21,7 +21,7 @@ import urllib.request
 import urllib.parse
 
 import build_gazette as gz
-from push_state import should_push
+from push_state import is_pushed, mark_pushed
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 POOL_FILE = os.path.join(BASE, "article_pool.json")
@@ -115,8 +115,13 @@ def push_serverchan(sendkey, title, articles, read_url):
         with urllib.request.urlopen(req, timeout=30) as resp:
             body = resp.read().decode("utf-8", "ignore")
             print("PUSH RESULT:", body[:300])
+            try:
+                return json.loads(body).get("code") == 0
+            except Exception:
+                return '"code":0' in body.replace(" ", "") or "SUCCESS" in body
     except Exception as e:
         print("PUSH FAILED:", repr(e))
+        return False
 
 
 def main():
@@ -132,7 +137,7 @@ def main():
     write_outputs(page_html, today)
     save_state(chosen)
 
-    if not should_push("health", today):
+    if is_pushed("health", today):
         print("ALREADY PUSHED today, skip.")
         return
 
@@ -144,7 +149,12 @@ def main():
             owner = repo.split("/")[0]
             read_url = "https://%s.github.io/%s/" % (owner, repo.split("/")[-1])
         title = "环球健康读报 · %s" % today.strftime("%m月%d日")
-        push_serverchan(sendkey, title, chosen, read_url or "（阅读链接待配置 GitHub Pages）")
+        ok = push_serverchan(sendkey, title, chosen, read_url or "（阅读链接待配置 GitHub Pages）")
+        if ok:
+            mark_pushed("health", today)
+            print("PUSH CONFIRMED, state marked.")
+        else:
+            print("PUSH NOT CONFIRMED, state NOT marked; guard may retry.")
     else:
         print("SERVERCHAN_KEY not set, skip push.")
 
