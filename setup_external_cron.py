@@ -2,13 +2,15 @@
 """在 cron-job.org 创建/更新一个外部心跳任务，每小时触发 GitHub 巡检器。
 
 用法：
-  CRONJOB_API_KEY=你的cronjob_api_key GITHUB_TOKEN=你的GitHub_PAT python setup_external_cron.py
+  CRONJOB_API_KEY=你的cronjob_api_key python setup_external_cron.py
 
-GITHUB_TOKEN 需要对该仓库有 Actions:write 权限（fine-grained PAT 即可）。
+GITHUB_TOKEN 可不填：脚本会自动读取本机 Git 凭据管理器里的 GitHub token。
+若本机没有可用凭据，再设置 GITHUB_TOKEN 环境变量（需 Actions:write 权限）。
 脚本只输出 jobId，不会把 token 打印出来。
 """
 import os
 import json
+import subprocess
 import urllib.request
 import urllib.error
 
@@ -24,6 +26,25 @@ def require(name):
     if not value:
         raise SystemExit("缺少环境变量 %s" % name)
     return value
+
+
+def get_github_token():
+    value = os.environ.get("GITHUB_TOKEN", "").strip()
+    if value:
+        return value
+    try:
+        p = subprocess.run(
+            ["git", "credential", "fill"],
+            input="protocol=https\nhost=github.com\n\n",
+            text=True,
+            capture_output=True,
+        )
+        for line in (p.stdout or "").splitlines():
+            if line.startswith("password="):
+                return line.split("=", 1)[1]
+    except Exception:
+        pass
+    raise SystemExit("缺少 GitHub token：请设置 GITHUB_TOKEN，或确保本机已登录 GitHub。")
 
 
 def api(method, path, api_key, payload=None):
@@ -78,7 +99,7 @@ def build_job(github_token):
 
 def main():
     api_key = require("CRONJOB_API_KEY")
-    github_token = require("GITHUB_TOKEN")
+    github_token = get_github_token()
 
     jobs = api("GET", "/jobs", api_key).get("jobs", [])
     existing = next((j for j in jobs if j.get("title") == TITLE), None)
