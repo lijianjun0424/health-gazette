@@ -21,6 +21,7 @@ import urllib.request
 import urllib.parse
 
 import build_gazette as gz
+from push_state import should_push
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 POOL_FILE = os.path.join(BASE, "article_pool.json")
@@ -130,6 +131,10 @@ def main():
     page_html = render(chosen, gloss, today, issue_no)
     write_outputs(page_html, today)
     save_state(chosen)
+
+    if not should_push("health", today):
+        print("ALREADY PUSHED today, skip.")
+        return
 
     sendkey = os.environ.get("SERVERCHAN_KEY", "").strip()
     repo = os.environ.get("GITHUB_REPOSITORY", "")
